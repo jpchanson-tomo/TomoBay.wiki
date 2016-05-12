@@ -1,12 +1,12 @@
 Welcome to the TomoBay wiki!
 
-[[Model|Model]]
+[[model|model]]
 ---------------
 
 
-[[Presenter|Presenter]]
+[[presenter|presenter]]
 -----------------------
 
 
-[[View|View]]
+[[view|view]]
 -------------
