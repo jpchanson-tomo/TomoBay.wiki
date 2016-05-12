@@ -5,6 +5,4 @@
 
 Design  
 ------
-
-
 - IS AN AbstractPresenterAction
