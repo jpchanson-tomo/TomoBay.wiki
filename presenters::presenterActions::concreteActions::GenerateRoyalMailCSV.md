@@ -8,7 +8,6 @@ Design
 - IS AN AbstractPresenterAction
 
 ##Flow
-
 1. grab associated information based on the Sales record number and account.
 2. create array of size 13
 3. store information from 1. and passed in from user into the array.
