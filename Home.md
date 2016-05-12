@@ -4,7 +4,7 @@ Welcome to the TomoBay wiki!
 ---------------
 
 
-[[presenter|presenter]]
+[[presenters|presenters]]
 -----------------------
 
 
