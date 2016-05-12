@@ -15,8 +15,7 @@ Design
 4. call Winstock Rest API for weight.
 5. store weight in array
 6. send array to RoyalMailCSVGenerator specifying the file to create.
-
+7. return value indicating success or failure.
 
 ##See Also
-[[Model:RoyalMailCSVGenerator|Model:RoyalMailCSVGenerator]]
-7. return value indicating success or failure.
+[[Model::royalMail::RoyalMailCSVGenerator|Model::royalMail::RoyalMailCSVGenerator]]
